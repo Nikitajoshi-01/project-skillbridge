@@ -1,0 +1,332 @@
+{
+  "sde-intern": {
+    "title": "SDE Intern",
+    "aliases": ["sde intern", "sde internship", "software engineer intern", "software engineering intern", "swe intern", "software development engineer intern", "software development intern", "software intern", "sde"],
+    "summary": "Software Development Engineer interns write production-quality code in a team under mentorship. Selection is dominated by data structures and algorithms, core CS fundamentals, clean code and the ability to communicate your thinking while solving problems.",
+    "skills": [
+      {"any_of": ["java", "cpp", "python"], "label": "One core language (Java, C++ or Python)", "importance": "must", "level": 3},
+      {"skill": "data-structures", "importance": "must", "level": 3},
+      {"skill": "algorithms", "importance": "must", "level": 3},
+      {"skill": "dynamic-programming", "importance": "should", "level": 2},
+      {"skill": "oop", "importance": "must", "level": 3},
+      {"skill": "operating-systems", "importance": "should", "level": 2},
+      {"skill": "dbms", "importance": "should", "level": 2},
+      {"skill": "sql", "importance": "should", "level": 2},
+      {"skill": "computer-networks", "importance": "nice", "level": 2},
+      {"skill": "low-level-design", "importance": "should", "level": 2},
+      {"skill": "system-design", "importance": "nice", "level": 1},
+      {"skill": "git", "importance": "should", "level": 2},
+      {"skill": "behavioral-interviews", "importance": "should", "level": 2},
+      {"skill": "communication", "importance": "nice", "level": 2}
+    ],
+    "interview": [
+      "Expect one or more online coding assessments with arrays, strings, hashing, trees, graphs and basic dynamic programming problems under a time limit.",
+      "Technical interviews are usually 45 to 60 minutes with one or two medium-difficulty coding problems; interviewers care about how you clarify requirements, reason about complexity and test your code.",
+      "Core CS fundamentals (OOP, OS, DBMS, networks) are commonly asked as short conceptual questions alongside coding.",
+      "Projects on your resume are discussed in depth: expect questions on design choices, trade-offs and what you would improve."
+    ],
+    "tips": [
+      "Practice a fixed set of problems by pattern (two pointers, sliding window, BFS/DFS, binary search, DP) rather than random problems.",
+      "Think aloud: state the brute force first, then optimize and state time and space complexity.",
+      "Prepare two or three projects you can explain end-to-end, including a bug you debugged and a trade-off you made.",
+      "Write code in a plain editor or a LeetCode-style environment without autocomplete at least a few times before interviews."
+    ],
+    "projects": [
+      "A URL shortener with a REST API, database and basic analytics",
+      "A real-time chat application with authentication using WebSockets",
+      "A mini search engine or autocomplete service built on a trie with unit tests",
+      "An open-source contribution (a documented bug fix or feature) to a project you use"
+    ]
+  },
+  "frontend-developer": {
+    "title": "Frontend Developer",
+    "aliases": ["frontend developer", "front end developer", "front-end developer", "frontend engineer", "front end engineer", "ui developer", "web developer", "react developer", "frontend intern", "frontend"],
+    "summary": "Frontend developers build fast, accessible and maintainable user interfaces. Employers look for strong JavaScript and React skills, solid CSS, API integration, testing habits and an eye for performance and usability.",
+    "skills": [
+      {"skill": "html-css", "importance": "must", "level": 4},
+      {"skill": "javascript", "importance": "must", "level": 4},
+      {"skill": "react", "importance": "must", "level": 3},
+      {"skill": "typescript", "importance": "should", "level": 3},
+      {"skill": "css-frameworks", "importance": "should", "level": 3},
+      {"skill": "rest-apis", "importance": "must", "level": 3},
+      {"skill": "git", "importance": "must", "level": 2},
+      {"skill": "web-performance", "importance": "should", "level": 2},
+      {"skill": "accessibility", "importance": "should", "level": 2},
+      {"skill": "frontend-testing", "importance": "should", "level": 2},
+      {"skill": "nextjs", "importance": "nice", "level": 2},
+      {"skill": "data-structures", "importance": "nice", "level": 2},
+      {"skill": "communication", "importance": "nice", "level": 2}
+    ],
+    "interview": [
+      "Live coding in JavaScript or React: build a small component (autocomplete, accordion, todo list) and discuss state management.",
+      "Questions on the browser: event loop, closures, the box model, CSS specificity, rendering and reflow.",
+      "Take-home or pair-programming tasks that test component design, accessibility and API integration.",
+      "A frontend system-design discussion (for example a news feed or a typeahead) covering state, caching and performance."
+    ],
+    "tips": [
+      "Keep a portfolio of two or three deployed apps with clean, responsive UIs and a public repository.",
+      "Be ready to explain why you chose a given state-management approach and how you handle loading, error and empty states.",
+      "Run Lighthouse and axe on your projects and mention the improvements you made."
+    ],
+    "projects": [
+      "A dashboard that consumes a public API with filtering, pagination and skeleton loaders",
+      "An accessible, responsive e-commerce storefront with cart persistence",
+      "A reusable component library with Storybook and component tests"
+    ]
+  },
+  "backend-developer": {
+    "title": "Backend Developer",
+    "aliases": ["backend developer", "back end developer", "back-end developer", "backend engineer", "back end engineer", "server side developer", "api developer", "backend intern", "backend"],
+    "summary": "Backend developers design and build reliable APIs, data models and services. Employers look for a strong language/framework, solid database skills, authentication and security awareness, testing and an understanding of scalability.",
+    "skills": [
+      {"any_of": ["nodejs-express", "java", "python"], "label": "A backend language and framework (Node/Express, Java or Python)", "importance": "must", "level": 3},
+      {"skill": "sql", "importance": "must", "level": 3},
+      {"skill": "nosql", "importance": "should", "level": 2},
+      {"skill": "rest-apis", "importance": "must", "level": 3},
+      {"skill": "authentication-security", "importance": "must", "level": 3},
+      {"skill": "data-structures", "importance": "should", "level": 3},
+      {"skill": "algorithms", "importance": "should", "level": 2},
+      {"skill": "system-design", "importance": "should", "level": 2},
+      {"skill": "caching", "importance": "should", "level": 2},
+      {"skill": "messaging-queues", "importance": "nice", "level": 2},
+      {"skill": "microservices", "importance": "nice", "level": 2},
+      {"skill": "docker", "importance": "should", "level": 2},
+      {"skill": "git", "importance": "must", "level": 2},
+      {"skill": "linux", "importance": "should", "level": 2},
+      {"skill": "cloud-basics", "importance": "should", "level": 2},
+      {"skill": "ci-cd", "importance": "nice", "level": 2},
+      {"skill": "unit-testing", "importance": "should", "level": 2},
+      {"skill": "computer-networks", "importance": "nice", "level": 2},
+      {"skill": "operating-systems", "importance": "nice", "level": 2}
+    ],
+    "interview": [
+      "Coding rounds with data structures and algorithms problems, often medium difficulty.",
+      "API and database design: model a schema, design endpoints, discuss indexing, pagination and error handling.",
+      "Discussion of authentication flows, password storage, token handling and common web vulnerabilities.",
+      "Basic system design: scale a read-heavy API with caching, queues and horizontal scaling."
+    ],
+    "tips": [
+      "Deploy at least one backend project with a database, authentication, tests and API documentation.",
+      "Be able to explain indexes, transactions and what happens when two requests update the same row.",
+      "Know how to debug in production: read logs, reproduce, add a test, fix."
+    ],
+    "projects": [
+      "A multi-user REST API with JWT auth, role-based access, rate limiting and OpenAPI docs",
+      "A job-queue based notification service with retries and a dead-letter queue",
+      "A URL shortener with Redis caching and click analytics"
+    ]
+  },
+  "full-stack-developer": {
+    "title": "Full-Stack Developer",
+    "aliases": ["full stack developer", "full-stack developer", "fullstack developer", "full stack engineer", "full-stack engineer", "mern developer", "mern stack developer", "full stack intern", "full stack"],
+    "summary": "Full-stack developers deliver features across UI, API and database. Employers look for working knowledge across the stack, end-to-end ownership, and the ability to ship and deploy complete applications.",
+    "skills": [
+      {"skill": "javascript", "importance": "must", "level": 4},
+      {"skill": "html-css", "importance": "must", "level": 3},
+      {"skill": "react", "importance": "must", "level": 3},
+      {"skill": "nodejs-express", "importance": "must", "level": 3},
+      {"skill": "rest-apis", "importance": "must", "level": 3},
+      {"skill": "authentication-security", "importance": "must", "level": 3},
+      {"any_of": ["sql", "nosql"], "label": "A database (SQL or MongoDB)", "importance": "must", "level": 3},
+      {"skill": "git", "importance": "must", "level": 2},
+      {"skill": "typescript", "importance": "should", "level": 2},
+      {"skill": "css-frameworks", "importance": "should", "level": 2},
+      {"skill": "unit-testing", "importance": "should", "level": 2},
+      {"skill": "docker", "importance": "nice", "level": 2},
+      {"skill": "cloud-basics", "importance": "nice", "level": 2},
+      {"skill": "data-structures", "importance": "should", "level": 2},
+      {"skill": "system-design", "importance": "nice", "level": 1}
+    ],
+    "interview": [
+      "A take-home or live exercise building a small feature across UI and API.",
+      "Questions on how the browser, the server and the database interact, including auth flows and CORS.",
+      "Debugging exercises: find why a request fails or a component re-renders too often.",
+      "Coding questions at easy-to-medium difficulty."
+    ],
+    "tips": [
+      "Own a complete deployed project with auth, CRUD, a database and a CI pipeline.",
+      "Practice explaining the whole request path from click to database and back.",
+      "Add tests to at least one critical flow."
+    ],
+    "projects": [
+      "A MERN task or expense tracker with auth, charts and deployment",
+      "A collaborative notes app with real-time updates",
+      "A job-application tracker with file uploads and email notifications"
+    ]
+  },
+  "ml-engineer": {
+    "title": "ML Engineer",
+    "aliases": ["ml engineer", "machine learning engineer", "machine learning intern", "ml intern", "ai engineer", "ai ml engineer", "deep learning engineer", "applied scientist", "ml"],
+    "summary": "ML engineers build, evaluate and deploy machine-learning systems. Employers look for strong Python and ML fundamentals, mathematical grounding, deep-learning frameworks, and the engineering skills to ship and monitor models.",
+    "skills": [
+      {"skill": "python", "importance": "must", "level": 4},
+      {"skill": "numpy-pandas", "importance": "must", "level": 3},
+      {"skill": "math-for-ml", "importance": "must", "level": 3},
+      {"skill": "statistics", "importance": "should", "level": 3},
+      {"skill": "machine-learning", "importance": "must", "level": 3},
+      {"skill": "deep-learning", "importance": "must", "level": 3},
+      {"any_of": ["nlp", "computer-vision", "llm-genai"], "label": "A specialization (NLP, computer vision or LLMs)", "importance": "should", "level": 2},
+      {"skill": "llm-genai", "importance": "should", "level": 2},
+      {"skill": "mlops", "importance": "should", "level": 2},
+      {"skill": "sql", "importance": "should", "level": 2},
+      {"skill": "data-structures", "importance": "should", "level": 3},
+      {"skill": "git", "importance": "must", "level": 2},
+      {"skill": "docker", "importance": "should", "level": 2},
+      {"skill": "cloud-basics", "importance": "nice", "level": 2},
+      {"skill": "unit-testing", "importance": "nice", "level": 2},
+      {"skill": "system-design", "importance": "nice", "level": 2}
+    ],
+    "interview": [
+      "ML fundamentals: bias-variance, regularization, evaluation metrics, overfitting, cross-validation and how specific algorithms work.",
+      "Coding rounds in Python with data structures and algorithms, plus implementing an ML routine (k-means, logistic regression) from scratch.",
+      "Project deep-dive: data issues, baselines, metrics, error analysis and why the final model was chosen.",
+      "ML system design: how to take a model from notebook to production, handle drift and monitor quality."
+    ],
+    "tips": [
+      "Show end-to-end projects with a baseline, ablation and error analysis rather than only high accuracy.",
+      "Be able to derive and code gradient descent and explain precision/recall trade-offs.",
+      "Deploy at least one model behind an API with versioned artifacts."
+    ],
+    "projects": [
+      "A RAG-based question-answering system over your own documents with retrieval evaluation",
+      "An image or text classifier fine-tuned on a custom dataset and served through FastAPI in Docker",
+      "A recommendation system with offline metrics and an online-serving prototype"
+    ]
+  },
+  "data-scientist": {
+    "title": "Data Scientist",
+    "aliases": ["data scientist", "data science intern", "data science", "ds intern", "decision scientist", "research scientist data"],
+    "summary": "Data scientists turn data into decisions using statistics, modelling and clear communication. Employers look for strong statistics, SQL and Python, experimentation skills, and storytelling with data.",
+    "skills": [
+      {"skill": "python", "importance": "must", "level": 4},
+      {"skill": "sql", "importance": "must", "level": 3},
+      {"skill": "statistics", "importance": "must", "level": 4},
+      {"skill": "numpy-pandas", "importance": "must", "level": 4},
+      {"skill": "machine-learning", "importance": "must", "level": 3},
+      {"skill": "data-visualization", "importance": "must", "level": 3},
+      {"skill": "ab-testing", "importance": "should", "level": 3},
+      {"skill": "math-for-ml", "importance": "should", "level": 3},
+      {"skill": "communication", "importance": "should", "level": 3},
+      {"skill": "deep-learning", "importance": "nice", "level": 2},
+      {"skill": "llm-genai", "importance": "nice", "level": 2},
+      {"skill": "git", "importance": "should", "level": 2},
+      {"skill": "excel", "importance": "nice", "level": 2}
+    ],
+    "interview": [
+      "SQL screening with joins, window functions and aggregations on a realistic schema.",
+      "Statistics and probability questions: distributions, hypothesis testing, confidence intervals, p-values and common pitfalls.",
+      "Case study or take-home: explore a dataset, define metrics, model and present recommendations.",
+      "Experiment design: size and analyse an A/B test and explain trade-offs."
+    ],
+    "tips": [
+      "Frame every analysis as a business question, a method, a result and a decision.",
+      "Practice explaining statistical concepts in plain language.",
+      "Keep a portfolio with two end-to-end analyses published as clean notebooks or reports."
+    ],
+    "projects": [
+      "An end-to-end churn prediction analysis with business recommendations",
+      "A/B test analysis of a public dataset with power calculation",
+      "An interactive dashboard exploring a public dataset with a clear insight headline"
+    ]
+  },
+  "data-analyst": {
+    "title": "Data Analyst",
+    "aliases": ["data analyst", "business analyst", "data analytics intern", "analytics intern", "bi analyst", "business intelligence analyst", "data analytics"],
+    "summary": "Data analysts query, clean and visualise data to answer business questions. Employers look for fluent SQL, spreadsheet and BI-tool skills, statistical thinking and clear communication of insights.",
+    "skills": [
+      {"skill": "sql", "importance": "must", "level": 4},
+      {"skill": "excel", "importance": "must", "level": 3},
+      {"skill": "data-visualization", "importance": "must", "level": 3},
+      {"skill": "statistics", "importance": "should", "level": 3},
+      {"skill": "python", "importance": "should", "level": 3},
+      {"skill": "numpy-pandas", "importance": "should", "level": 3},
+      {"skill": "communication", "importance": "must", "level": 3},
+      {"skill": "ab-testing", "importance": "nice", "level": 2},
+      {"skill": "product-analytics", "importance": "nice", "level": 2}
+    ],
+    "interview": [
+      "SQL tests with joins, aggregation and window functions.",
+      "Case questions: define the metric, find the root cause of a drop, recommend actions.",
+      "Excel or BI exercise building a pivot table or dashboard from raw data.",
+      "Presentation of findings to a non-technical audience."
+    ],
+    "tips": [
+      "Practice structuring answers: clarify the metric, segment the data, hypothesise causes, recommend.",
+      "Publish a dashboard that answers a real question with a short written insight summary."
+    ],
+    "projects": [
+      "A sales performance dashboard with a written insights summary",
+      "A funnel and retention analysis of a public e-commerce dataset"
+    ]
+  },
+  "devops-engineer": {
+    "title": "DevOps / Cloud Engineer",
+    "aliases": ["devops engineer", "devops", "cloud engineer", "site reliability engineer", "sre", "platform engineer", "devops intern", "cloud devops engineer", "cloud intern"],
+    "summary": "DevOps and cloud engineers automate delivery and keep systems reliable. Employers look for Linux fluency, containers and orchestration, CI/CD, cloud platforms, infrastructure as code and monitoring.",
+    "skills": [
+      {"skill": "linux", "importance": "must", "level": 4},
+      {"skill": "scripting", "importance": "must", "level": 3},
+      {"skill": "git", "importance": "must", "level": 3},
+      {"skill": "docker", "importance": "must", "level": 3},
+      {"skill": "kubernetes", "importance": "should", "level": 3},
+      {"skill": "ci-cd", "importance": "must", "level": 3},
+      {"skill": "cloud-basics", "importance": "must", "level": 3},
+      {"skill": "infrastructure-as-code", "importance": "should", "level": 3},
+      {"skill": "monitoring-observability", "importance": "should", "level": 3},
+      {"skill": "computer-networks", "importance": "should", "level": 3},
+      {"skill": "operating-systems", "importance": "should", "level": 3},
+      {"skill": "python", "importance": "nice", "level": 2},
+      {"skill": "authentication-security", "importance": "nice", "level": 2}
+    ],
+    "interview": [
+      "Linux and networking troubleshooting scenarios: a service is down, find out why.",
+      "Hands-on: write a Dockerfile, a CI pipeline or a Terraform module.",
+      "Design a deployment pipeline with rollbacks, secrets management and monitoring.",
+      "Incident-response style questions on logs, metrics and alerts."
+    ],
+    "tips": [
+      "Keep a public repository that provisions and deploys an app end-to-end from code.",
+      "Practice explaining what happens when a deployment fails and how you roll back."
+    ],
+    "projects": [
+      "A CI/CD pipeline deploying a containerised app to a cloud VM or Kubernetes cluster",
+      "A Terraform-provisioned environment with Prometheus and Grafana dashboards"
+    ]
+  },
+  "product-manager": {
+    "title": "Product Manager",
+    "aliases": ["product manager", "associate product manager", "apm", "product management intern", "product intern", "pm intern", "technical product manager", "pm"],
+    "summary": "Product managers decide what to build and why, aligning users, engineering, design and business. Employers look for product sense, analytical thinking, prioritization, communication and enough technical literacy to work closely with engineers.",
+    "skills": [
+      {"skill": "product-sense", "importance": "must", "level": 4},
+      {"skill": "user-research", "importance": "should", "level": 3},
+      {"skill": "prioritization-roadmapping", "importance": "must", "level": 3},
+      {"skill": "product-analytics", "importance": "must", "level": 3},
+      {"skill": "communication", "importance": "must", "level": 4},
+      {"skill": "stakeholder-management", "importance": "should", "level": 3},
+      {"skill": "agile-scrum", "importance": "should", "level": 3},
+      {"skill": "prd-writing", "importance": "should", "level": 3},
+      {"skill": "technical-literacy", "importance": "should", "level": 3},
+      {"skill": "market-analysis", "importance": "should", "level": 3},
+      {"skill": "ab-testing", "importance": "should", "level": 2},
+      {"skill": "sql", "importance": "nice", "level": 2},
+      {"skill": "behavioral-interviews", "importance": "should", "level": 3}
+    ],
+    "interview": [
+      "Product design: design a product for a user group, define the problem, users, solutions and metrics.",
+      "Product improvement and estimation questions with clear structure.",
+      "Metrics and root-cause: a metric drops, find out why and what to do.",
+      "Strategy and prioritization trade-offs, plus behavioral questions on leadership, conflict and influence."
+    ],
+    "tips": [
+      "Use a consistent framework (user, problem, solution, metric, risk) and keep answers structured.",
+      "Prepare stories showing leadership without authority and data-informed decisions.",
+      "Ship something: a side product, a campus initiative or a feature spec reviewed by engineers."
+    ],
+    "projects": [
+      "A product teardown and improvement proposal of an app you use daily",
+      "A launched side project or campus tool with user interviews and a metrics write-up",
+      "A written PRD for a feature, reviewed by an engineer"
+    ]
+  }
+}

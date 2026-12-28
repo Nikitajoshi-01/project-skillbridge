@@ -1,0 +1,165 @@
+{
+  "amazon": {
+    "name": "Amazon",
+    "aliases": ["amazon", "amazon.com", "amazon web services", "aws"],
+    "culture": "Amazon hires against its Leadership Principles (customer obsession, ownership, bias for action, dive deep, deliver results and others). Behavioral evidence is weighed alongside technical ability in every interview loop.",
+    "interview_style": "Typically an online assessment with coding problems plus a work-style assessment, followed by technical interviews that each combine a coding problem with one or two Leadership Principle questions. Processes vary by country, year and team.",
+    "global": {"add": [{"skill": "leadership-principles", "importance": "must", "level": 3}], "boost": {}},
+    "roles": {
+      "sde-intern": {
+        "summary": "Amazon SDE intern candidates are evaluated on data structures and algorithms, problem solving under time pressure and Leadership Principles. Object-oriented design questions are common.",
+        "boost": {
+          "data-structures": {"level": 3, "importance": "must"},
+          "algorithms": {"level": 3, "importance": "must"},
+          "dynamic-programming": {"level": 3, "importance": "must"},
+          "low-level-design": {"level": 3, "importance": "should"},
+          "behavioral-interviews": {"level": 3, "importance": "must"}
+        },
+        "interview": [
+          "Amazon online assessments are commonly reported to include two coding problems of easy-to-medium difficulty on arrays, strings, trees and graphs, plus work-style and logical reasoning sections.",
+          "In interviews, each round typically pairs a coding problem with one or two behavioral questions mapped to Leadership Principles, so prepare STAR stories with measurable results.",
+          "Object-oriented design (for example a parking lot or a library system) is a frequent interview topic for SDE roles."
+        ],
+        "tips": [
+          "Prepare at least two STAR stories per Leadership Principle, especially Customer Obsession, Ownership, Dive Deep, Bias for Action and Deliver Results.",
+          "Practice Amazon-tagged medium problems on trees, graphs, heaps and dynamic programming.",
+          "Explain trade-offs and edge cases out loud; interviewers listen for how you think about customers and constraints."
+        ]
+      }
+    }
+  },
+  "google": {
+    "name": "Google",
+    "aliases": ["google", "alphabet", "google india"],
+    "culture": "Google values general cognitive ability, role-related knowledge, leadership and 'Googleyness' (collaboration, comfort with ambiguity, intellectual humility).",
+    "interview_style": "Typically phone or video screens followed by a virtual onsite of several 45-minute interviews, mostly coding and algorithms with some behavioral discussion. Processes vary by program and region.",
+    "global": {"add": [], "boost": {}},
+    "roles": {
+      "sde-intern": {
+        "summary": "Google software engineering intern interviews emphasise algorithmic problem solving, clean code and communication. Graphs, trees, dynamic programming and complexity analysis come up regularly.",
+        "boost": {
+          "data-structures": {"level": 4, "importance": "must"},
+          "algorithms": {"level": 4, "importance": "must"},
+          "dynamic-programming": {"level": 3, "importance": "must"},
+          "communication": {"level": 3, "importance": "should"}
+        },
+        "interview": [
+          "Coding interviews are commonly conducted in a shared document or editor with an emphasis on correctness, complexity and testing.",
+          "Interviewers often add follow-ups that change constraints, so be ready to adapt and discuss alternative approaches."
+        ],
+        "tips": [
+          "Practice graph, tree and DP problems at medium-hard level and explain complexity precisely.",
+          "Practice coding without an IDE and walking through test cases by hand.",
+          "Talk through ambiguity: ask clarifying questions before coding."
+        ]
+      }
+    }
+  },
+  "microsoft": {
+    "name": "Microsoft",
+    "aliases": ["microsoft", "msft", "microsoft india"],
+    "culture": "Microsoft emphasises a growth mindset, collaboration and inclusive engineering. Interviewers look for clear thinking, learning agility and clean, maintainable code.",
+    "interview_style": "Typically coding assessment or screening followed by several technical interviews with coding and design discussion, plus behavioral questions on collaboration and learning. Processes vary by team and region.",
+    "global": {"add": [], "boost": {}},
+    "roles": {
+      "sde-intern": {
+        "summary": "Microsoft software engineering intern interviews focus on data structures and algorithms, readable code, testing and the ability to discuss design choices and learn from feedback.",
+        "boost": {
+          "data-structures": {"level": 3, "importance": "must"},
+          "algorithms": {"level": 3, "importance": "must"},
+          "oop": {"level": 3, "importance": "must"},
+          "low-level-design": {"level": 2, "importance": "should"},
+          "communication": {"level": 3, "importance": "should"}
+        },
+        "interview": [
+          "Expect coding problems on arrays, strings, linked lists, trees and graphs, with follow-ups on optimization and testing.",
+          "Behavioral questions often explore how you learn from mistakes and collaborate in a team (growth mindset)."
+        ],
+        "tips": [
+          "Write clean, well-named code and test it with examples before saying you are done.",
+          "Prepare a story about learning something difficult quickly and a story about receiving critical feedback."
+        ]
+      }
+    }
+  },
+  "meta": {
+    "name": "Meta",
+    "aliases": ["meta", "facebook", "meta platforms"],
+    "culture": "Meta values moving fast, impact and building at scale. Coding interviews emphasise speed and accuracy on algorithmic problems.",
+    "interview_style": "Typically a recruiter call, one or two technical phone screens with two coding problems each in about 40 to 45 minutes, and a virtual onsite with coding and behavioral rounds. Processes vary by program and region.",
+    "global": {"add": [], "boost": {}},
+    "roles": {
+      "sde-intern": {
+        "summary": "Meta software engineering intern interviews test speed and accuracy on algorithmic coding problems, usually two problems per round, plus behavioral questions about impact and collaboration.",
+        "boost": {
+          "data-structures": {"level": 4, "importance": "must"},
+          "algorithms": {"level": 4, "importance": "must"},
+          "dynamic-programming": {"level": 2, "importance": "should"},
+          "communication": {"level": 3, "importance": "should"}
+        },
+        "interview": [
+          "Rounds are commonly fast-paced with two problems in under an hour, so fluency with standard patterns matters.",
+          "Behavioral questions focus on impact, conflict and working in ambiguity."
+        ],
+        "tips": [
+          "Time-box practice: two medium problems in 40 minutes, coding cleanly the first time.",
+          "Know hash maps, two pointers, sliding window, BFS/DFS and binary search patterns cold."
+        ]
+      }
+    }
+  },
+  "adobe": {
+    "name": "Adobe",
+    "aliases": ["adobe", "adobe systems", "adobe india"],
+    "culture": "Adobe values creativity, collaboration and product craftsmanship. Interviews look for solid CS fundamentals, practical problem solving and clear explanation of your projects.",
+    "interview_style": "Typically an online coding assessment followed by technical interviews covering data structures, algorithms, core CS subjects and project discussion, then a managerial or HR conversation. Processes vary by role and region.",
+    "global": {"add": [], "boost": {}},
+    "roles": {
+      "sde-intern": {
+        "summary": "Adobe SDE intern interviews combine data structures and algorithms with core CS fundamentals (OOP, OS, DBMS) and in-depth discussion of your projects.",
+        "boost": {
+          "data-structures": {"level": 3, "importance": "must"},
+          "algorithms": {"level": 3, "importance": "must"},
+          "operating-systems": {"level": 3, "importance": "should"},
+          "dbms": {"level": 3, "importance": "should"},
+          "oop": {"level": 3, "importance": "must"}
+        },
+        "interview": [
+          "Coding questions at easy-to-medium difficulty, often with follow-ups on complexity and edge cases.",
+          "Core CS subjects (OS, DBMS, OOP) are commonly asked as conceptual questions in the technical rounds."
+        ],
+        "tips": [
+          "Revise OS and DBMS fundamentals: processes vs threads, deadlocks, indexing, normalization, transactions.",
+          "Be ready to walk through the architecture and challenges of every project on your resume."
+        ]
+      }
+    }
+  },
+  "flipkart": {
+    "name": "Flipkart",
+    "aliases": ["flipkart", "flipkart internet"],
+    "culture": "Flipkart builds large-scale e-commerce systems and values ownership, customer focus and engineering depth. Candidates are often assessed on both problem solving and design skills.",
+    "interview_style": "Typically an online coding round, followed by technical interviews that can include data structures and algorithms, a machine-coding (low-level design) round and a managerial discussion. Processes vary by year and role.",
+    "global": {"add": [], "boost": {}},
+    "roles": {
+      "sde-intern": {
+        "summary": "Flipkart SDE intern selection is commonly reported to include DSA problem solving and a machine-coding or low-level design round where you build a small working system with clean, extensible code.",
+        "boost": {
+          "data-structures": {"level": 3, "importance": "must"},
+          "algorithms": {"level": 3, "importance": "must"},
+          "low-level-design": {"level": 3, "importance": "must"},
+          "oop": {"level": 3, "importance": "must"},
+          "dbms": {"level": 2, "importance": "should"}
+        },
+        "interview": [
+          "A machine-coding round asks you to implement a small system (for example a parking lot or a cab booking service) in a limited time with working, extensible code.",
+          "DSA rounds focus on medium-difficulty problems with emphasis on optimal solutions and edge cases."
+        ],
+        "tips": [
+          "Practice machine-coding problems with a timer: model entities first, keep classes cohesive, then add features.",
+          "Make code easy to extend: use interfaces and design patterns where they genuinely help."
+        ]
+      }
+    }
+  }
+}

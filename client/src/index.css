@@ -1,0 +1,38 @@
+@import '@fontsource-variable/schibsted-grotesk';
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { background: #F1F4F2; color: #13222B; -webkit-font-smoothing: antialiased; }
+  body { @apply font-sans text-[15px] leading-relaxed; min-height: 100vh; }
+  h1, h2, h3 { @apply font-bold tracking-tight text-ink; text-wrap: balance; }
+  h1 { @apply text-4xl sm:text-5xl tracking-tightest leading-[1.04]; }
+  h2 { @apply text-2xl tracking-tightest leading-tight; }
+  h3 { @apply text-lg leading-snug; }
+  p { text-wrap: pretty; }
+  a { @apply text-span-dark underline decoration-span/40 underline-offset-2 hover:decoration-span; }
+  :focus-visible { outline: 2px solid #0F7A82; outline-offset: 2px; border-radius: 4px; }
+  ::selection { background: #BFE3E5; }
+}
+
+@layer components {
+  .btn { @apply inline-flex items-center justify-center gap-2 rounded-md px-4 py-2.5 text-sm font-semibold transition-colors disabled:cursor-not-allowed disabled:opacity-50; }
+  .btn-primary { @apply btn bg-ink text-chalk hover:bg-span-dark no-underline; }
+  .btn-ghost { @apply btn border border-chalk-3 bg-transparent text-ink hover:bg-chalk-2 no-underline; }
+  .btn-quiet { @apply inline-flex items-center gap-1 text-sm font-semibold text-ink-2 hover:text-ink no-underline; }
+  .input { @apply w-full rounded-md border border-chalk-3 bg-white px-3 py-2.5 text-[15px] text-ink placeholder:text-ink-3 focus:border-span; }
+  .label { @apply mb-1.5 block text-sm font-semibold text-ink; }
+  .hint { @apply text-sm text-ink-3; }
+  .rule { @apply border-t border-chalk-3; }
+  .tnum { font-variant-numeric: tabular-nums; }
+  .chip { @apply inline-flex items-center rounded-full px-2.5 py-0.5 text-xs font-semibold; }
+}
+
+/* hatched fill for the missing portion of a skill ruler */
+.hatch { background-image: repeating-linear-gradient(135deg, rgba(194,59,42,.55) 0 2px, transparent 2px 6px); }
+
+/* the one orchestrated motion: planks of the span settle into place once on load */
+@keyframes settle { from { transform: translateY(-14px); opacity: 0; } to { transform: none; opacity: 1; } }
+.plank { animation: settle .5s cubic-bezier(.2,.8,.2,1) both; animation-delay: calc(var(--i) * 28ms); }
+@media (prefers-reduced-motion: reduce) { .plank { animation: none; } * { scroll-behavior: auto !important; } }
